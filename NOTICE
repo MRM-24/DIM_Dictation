@@ -1,0 +1,30 @@
+DIM Dictation (v1.0)
+First Public GitHub Release — Version 1.0
+Copyright (c) 2026 MRM-24 (https://github.com/MRM-24/DIM_Dictation)
+
+This software is free software licensed under the GNU General Public License
+version 3.0 (GNU GPL v3.0). See the LICENSE file in this repository for the
+complete legal text of the license.
+
+Mandatory Attribution & Copyleft Notice:
+1. Copyright & Attribution: Any verbatim copy, fork, modified version,
+   repackaged APK, or derivative work of DIM Dictation (in source or binary
+   form) MUST retain this copyright notice intact, credit MRM-24 as the
+   original creator, and preserve the repository link:
+   https://github.com/MRM-24/DIM_Dictation
+2. Modification Marking: In accordance with GNU GPL v3.0 Section 5, anyone
+   modifying this software must carry prominent notices stating that the files
+   were changed and the relevant date of modification, and must not
+   misrepresent modified builds as official releases by MRM-24.
+3. Copyleft & Corresponding Source: Any redistributed binary or modified work
+   MUST remain licensed as a whole under GNU GPL v3.0, with full Corresponding
+   Source made available under the terms of GNU GPL v3.0.
+4. No Warranty / Limitation of Liability: In accordance with GNU GPL v3.0
+   Sections 15, 16, and 17, this program is distributed "AS IS" without any
+   warranty of any kind, express or implied, and without liability for damages
+   to the maximum extent permitted by applicable law.
+
+Additional Legal Documents:
+- Usage Terms, International & EEA/UK Privacy Disclosures,
+  BYOK Responsibilities, and Anti-Cheat Warnings: see TERMS.md
+- Zero-Telemetry & Direct BYOK Privacy Disclosures: see PRIVACY.md

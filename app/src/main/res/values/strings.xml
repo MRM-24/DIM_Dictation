@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DIM Dictation</string>
+    <string name="accessibility_service_description">Detects when an editable (non-password) text field is focused so the DIM Dictation floating mic can appear and insert dictated text at your cursor. Screen contents are never read, logged, or uploaded.</string>
+    <string name="ime_name">DIM Voice Keyboard</string>
+    <string name="ime_subtype_label">DIM Live Voice</string>
+</resources>
